@@ -19,6 +19,9 @@ Looking at the front of the transmitter board, the side with the round metal pla
 For the antenna length, I used this online [antenna length calculator](http://www.csgnetwork.com/antennagenericfreqlencalc.html). I trimmed a piece of solid copper wire to ~6.5 inches and stuck it directly into the breadboard.  
 
 #### Connections  
+
+![Transmitter](pictures/tx-board.JPG)  
+
 | Transmitter Pin | Description |
 | --- | --- |
 | 1 | GND |
@@ -31,8 +34,6 @@ For the antenna length, I used this online [antenna length calculator](http://ww
 | A0 | Photo cell - |
 | D4 | Transmitter Indicator LED + |
 | D5 | Transmitter Pin 2 |
-
-![Transmitter](pictures/tx-board.JPG)
 
 ---
 
