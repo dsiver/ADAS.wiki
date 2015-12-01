@@ -3,10 +3,7 @@
 ## Boards  
 
 ### Transmitter  
-
-
-### Receiver  
-![Transmitter](pictures/rx-board.JPG)
+[Transmitter](pictures/tx-board.JPG)
 
 ### Opto Isolator  
 ![Opto isolator on mini breadboard, front](pictures/tx-opto1.JPG)  
@@ -16,3 +13,6 @@
 ![Opto isolator attached to breadboard](pictures/tx-opto4.JPG)  
 
 ![Opto isolator attached to doorbell solenoid](pictures/tx-opto5.JPG)  
+
+### Receiver  
+![Receiver](pictures/rx-board.JPG)
