@@ -15,11 +15,15 @@
 * 470 Ohm resistors x 3
 * 10K Ohm resistor
 * Receptacle x 2
+* [Ground Pigtails x 2 (link is a 25 ct. for information purposes only)](http://www.lowes.com/pd_158077-1781-GGP-1282_1z0yt4n__?productId=4578460&pl=1)
 * [Outlet Boxes x 2](http://www-public.tnb.com/ps/fulltilt/index.cgi?part=4SDW12)
 * [RS 12 Outlet Box Cover](http://www-public.tnb.com/ps/fulltilt/index.cgi?part=RS12)
 * [Blank cover](http://www.lowes.com/pd_55761-427-8752_1z0yt4x__?productId=3129183&pl=1&Ntt=box+cover)
 * [Utility Box](http://www-public.tnb.com/ps/fulltilt/index.cgi?part=5835112)
 * [Utility box receptacle cover](http://www.lowes.com/pd_70955-427-864X___?productId=3129399&pl=1&Ntt=utility+box+receptacle+cover)
+* [1/2 in. Rigid Nipple](http://www.lowes.com/pd_108585-15527-44360___?productId=3389352&pl=1&Ntt=rigid+nipple)
+* [1/2 in. Chase Nipple](http://www.lowes.com/pd_54734-15527-49202___?productId=1092475&pl=1&Ntt=rigid+nipple)
+* [1/2 in. Lock Nut x 5](http://www.lowes.com/pd_75443-15527-49101_1z0yt4x__?productId=1100173&pl=1&Ntt=lock+nut)
 * CPU power cables x 2
 * Means of fastening CPU power cables to outlet boxes ([these work](http://www.lowes.com/pd_114477-15527-45501___?productId=1004987&pl=1&Ntt=mc+connectors))
 
@@ -42,3 +46,6 @@ For installing ADAS in a home, verify the voltage output of the bell transformer
 5. Plug the CPU cable into a live outlet.
 6. Check the receptacle with a meter or receptacle tester to make sure you wired it correctly.
 ![Attach cover to receptacle, plug power cable into live outlet, test receptacle](pictures/bell-transformer5.JPG)
+7. Check the transformer by touching the terminals with test leads.
+![Check the transformer by touching the terminals with test leads](pictures/bell-transformer6.JPG)
+8. Assemble the UT box, 2nd outlet box, 
