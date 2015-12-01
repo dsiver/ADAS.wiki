@@ -78,6 +78,12 @@ Looking at the front of the receiver board, the side with the trim potentiometer
 | 7 | GND |
 | 8 | Antenna |
 
+| Relay Pin | Description |
+| --- | --- |
+| S | Signal In |
+| + | 5V |
+| - | GND |
+
 | Arduino Pin | Device Pin |
 | --- | --- |
 | D2 | Receiver Indicator LED |
