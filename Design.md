@@ -19,6 +19,8 @@
 * [Blank cover](http://www.lowes.com/pd_55761-427-8752_1z0yt4x__?productId=3129183&pl=1&Ntt=box+cover)
 * [Utility Box](http://www-public.tnb.com/ps/fulltilt/index.cgi?part=5835112)
 * [Utility box receptacle cover](http://www.lowes.com/pd_70955-427-864X___?productId=3129399&pl=1&Ntt=utility+box+receptacle+cover)
+* CPU power cables x 2
+* Means of fastening CPU power cables to outlet boxes ([these work](http://www.lowes.com/pd_114477-15527-45501___?productId=1004987&pl=1&Ntt=mc+connectors))
 
 For the purposes of this prototype, I used the following doorbell kit:
 [Utilitech White Doorbell Kit](http://www.lowes.com/pd_72914-85538-UT-27103-02_1z0vidf__?productId=50237321&pl=1&Ntt=doorbell)
