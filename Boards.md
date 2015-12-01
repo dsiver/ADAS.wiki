@@ -16,6 +16,8 @@ Looking at the front of the transmitter board, the side with the round metal pla
 3. Vcc  
 4. Antenna  
 
+For the antenna length, I used this online [antenna length calculator](http://www.csgnetwork.com/antennagenericfreqlencalc.html). I trimmed a piece of solid copper wire to ~6.5 inches and stuck it directly into the breadboard.  
+
 #### Connections  
 | Transmitter Pin | Arduino Pin |
 | --------------- | ----------- |
