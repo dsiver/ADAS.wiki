@@ -10,7 +10,7 @@ Both boards are assembled with [Arduino UNO R3's](https://www.arduino.cc/en/Main
 
 Looking at the front of the transmitter board, the side with the round metal plate, the pinout from left to right is:  
 1. GND  
-2. Data In  
+2. Data In (Digital pin 5)  
 3. Vcc  
 4. Antenna  
 
@@ -31,4 +31,16 @@ Looking at the front of the transmitter board, the side with the round metal pla
 
 ### Receiver  
 [RF Link receiver datasheet](http://cdn.sparkfun.com/datasheets/Wireless/General/RWS-371-6_433.92MHz_ASK_RF_Receiver_Module_Data_Sheet.pdf)
-![Receiver](pictures/rx-board.JPG)
+![Receiver](pictures/rx-board.JPG)  
+
+Looking at the front of the receiver board, the side with the trim potentiometer and copper coil, the pinout from left to right is as following:  
+1. GND  
+2. Digital Out (to digital pin 3)  
+3. Linear Out (unused)  
+4. Vcc  
+5. Vcc  
+6. GND  
+7. GND  
+8. Antenna  
+
+I connected all pins except for 3 and 8 to the Arduino.
