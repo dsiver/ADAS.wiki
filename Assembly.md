@@ -55,3 +55,5 @@ For installing ADAS in a home, verify the voltage output of the bell transformer
 ![Connect the feed from the power cable to the line side of the relay, relay Normally Open terminal to line side of receptacle, insulate the bottom of relay board from metal outlet box](pictures/rx-box3.JPG)
 10. Close up the UT box. Notice I have one tap between the relay and outlet. This is for a 5x20 5A 125V fuse. [Radio Shack](https://www.radioshack.com/products/radioshack-5-amp-in-line-fuse-holder-for-5x20mm-fuses?variant=5717205765) is supposed to carry an inline fuse holder, but I could not find one in stock locally. Attach wires of your choosing to the S (Signal), + (5V), - (GND) pins of the relay and run them through the chase nipple and outside the box. This is necessary to interface Arduino pins. I used F/F jumper wires.
 ![Close UT Box, attach wires to relay and run through chase nipple to outside of box](pictures/rx-box4.JPG)
+
+[On to setting up the boards](https://github.com/dsiver/ADAS/wiki/Boards)
