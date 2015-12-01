@@ -18,5 +18,4 @@ Take a look at the project in action on YouTube:
 " target="_blank"><img src="http://img.youtube.com/vi/so2m3rYfi-k/0.jpg" 
 alt="ADAS in action" width="640" height="480" border="10" /></a>
 
-### Contributors
-David Siver
+[On to assembly](https://github.com/dsiver/ADAS/wiki/Assembly)
