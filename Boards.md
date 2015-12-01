@@ -28,6 +28,7 @@ For the antenna length, I used this online [antenna length calculator](http://ww
 
 | Arduino Pin | Device Pin |
 | --- | --- |
+| A0 | Photo cell - |
 | D4 | Transmitter Indicator LED + |
 | D5 | Transmitter Pin 2 |
 
@@ -54,10 +55,6 @@ Across from the photo resistor, I connected the lamp out of the spare doorbell b
 ![Opto isolator on mini breadboard, back](pictures/tx-opto2.JPG)  
 
 ![Opto isolator attached to breadboard](pictures/tx-opto4.JPG)  
-
-| Photocell | Transmitter Board |
-| --- | --- |
-| - | A0 |
 
 ![Opto isolator attached to doorbell solenoid](pictures/tx-opto5.JPG)  
 Connect the lamp to the terminals of the doorbell solenoid with the leads you soldered to the lamp's board, polarity does not matter.  
