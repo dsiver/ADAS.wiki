@@ -19,6 +19,10 @@ Looking at the front of the transmitter board, the side with the round metal pla
 ---
 
 ### Opto Isolator  
+
+I used the following breadboard to assemble this circuit:
+![Mini breadboard](pictures/parts-small-breadboard.JPG)  
+
 ![Opto isolator on mini breadboard, front](pictures/tx-opto1.JPG)  
 
 ![Opto isolator on mini breadboard, back](pictures/tx-opto2.JPG)  
