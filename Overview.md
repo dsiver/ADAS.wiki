@@ -9,7 +9,6 @@ Solutions already exist to resolve this issue, but can require great expense to 
 The Arduino Doorbell Alert System (ADAS) utilizes radio frequencies and requires no additional wiring to a home, installs with relative ease, and provides an electrical outlet to power a lamp.
 
 Here is a picture of the finished prototype:
-![Completed ADAS prototype.](https://drive.google.com/file/d/0B_uisMtnrhTLVkpVS0ZLQmxhb0E/view?usp=sharing)
 
 ### Contributors
 David Siver
