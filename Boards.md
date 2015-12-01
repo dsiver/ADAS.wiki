@@ -3,7 +3,7 @@
 ## Boards  
 
 ### Transmitter  
-[Transmitter](pictures/tx-board.JPG)
+![Transmitter](pictures/tx-board.JPG)
 
 ### Opto Isolator  
 ![Opto isolator on mini breadboard, front](pictures/tx-opto1.JPG)  
