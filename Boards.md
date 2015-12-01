@@ -1,7 +1,9 @@
 # Arduino Doorbell Alert System  
 
 ## Boards  
-Both boards are assembled with [Arduino UNO R3's](https://www.arduino.cc/en/Main/ArduinoBoardUno). Any Arduinos with ATmega328P processors will work, provided they have enough pin outs. The sketches will compile and run on [Arduino Pro Mini's](https://www.arduino.cc/en/Main/ArduinoBoardProMini) as well.
+Both boards are assembled with [Arduino UNO R3's](https://www.arduino.cc/en/Main/ArduinoBoardUno). Any Arduinos with ATmega328P processors will work, provided they have enough pin outs. The sketches will compile and run on [Arduino Pro Mini's](https://www.arduino.cc/en/Main/ArduinoBoardProMini) as well.  
+
+I placed 470 Ohm resistors between component and Arduino digital pin connections.
 
 ---
 
@@ -10,7 +12,7 @@ Both boards are assembled with [Arduino UNO R3's](https://www.arduino.cc/en/Main
 
 Looking at the front of the transmitter board, the side with the round metal plate, the pinout from left to right is:  
 1. GND  
-2. Data In (Digital pin 5)  
+2. Data In    
 3. Vcc  
 4. Antenna  
 
@@ -48,12 +50,12 @@ Across from the photo resistor, I connected the lamp out of the spare doorbell b
 
 Looking at the front of the receiver board, the side with the trim potentiometer and copper coil, the pinout from left to right is as following:  
 1. GND  
-2. Digital Out (to digital pin 3)  
-3. Linear Out (unused)  
+2. Digital Out  
+3. Linear Out  
 4. Vcc  
 5. Vcc  
 6. GND  
 7. GND  
 8. Antenna  
 
-I connected all pins except for 3 and 8 to the Arduino.
+I connected all pins except for #3.
