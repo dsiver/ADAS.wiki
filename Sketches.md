@@ -54,8 +54,6 @@ void toggleLED(String mode, int pin) {
 }
 ```
 
-[Transmitter Repository](https://github.com/dsiver/project-2-tx)
-
 ## Receiver
 
 ```c++
@@ -177,4 +175,8 @@ void toggleRelay(String mode) {
   }
 }
 ```
-[Receiver Repository](https://github.com/dsiver/project-2-rx)
+
+## Repositories  
+
+[Transmitter](https://github.com/dsiver/project-2-tx)  
+[Receiver](https://github.com/dsiver/project-2-rx)  
