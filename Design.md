@@ -6,7 +6,7 @@
 
 * Arduino UNO x 2
 * Breadboard x 3 (one needs to be [mini](https://www.sparkfun.com/products/12043))
-* [Photo cell](https://www.sparkfun.com/products/90880
+* [Photo cell](https://www.sparkfun.com/products/90880)
 * [5V Relay](https://www.parallax.com/product/27115)
 * [RF Link 433MHz Transmitter](https://www.sparkfun.com/products/10534)
 * [RF Link 433MHz Receiver](https://www.sparkfun.com/products/10532)
