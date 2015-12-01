@@ -16,6 +16,13 @@ Looking at the front of the transmitter board, the side with the round metal pla
 3. Vcc  
 4. Antenna  
 
+#### Connections  
+| Transmitter Pin | Arduino Pin |
+| --------------- | ----------- |
+| 2 | D5 |
+
+
+
 ![Transmitter](pictures/tx-board.JPG)
 
 ---
