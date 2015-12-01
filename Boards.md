@@ -66,13 +66,21 @@ Connect the lamp to the terminals of the doorbell solenoid with the leads you so
 ![Receiver](pictures/rx-board.JPG)  
 
 Looking at the front of the receiver board, the side with the trim potentiometer and copper coil, the pinout from left to right is as following:  
-1. GND  
-2. Digital Out  
-3. Linear Out  
-4. Vcc  
-5. Vcc  
-6. GND  
-7. GND  
-8. Antenna  
 
-I connected all pins except for #3.
+| Receiver Pin | Description |
+| --- | --- |
+| 1 | GND |
+| 2 | Digital Out |
+| 3 | Linear Out |
+| 4 | 5V |
+| 5 | 5V |
+| 6 | GND |
+| 7 | GND |
+| 8 | Antenna |
+
+| Arduino Pin | Device Pin |
+| --- | --- |
+| D2 | Receiver Indicator LED |
+| D3 | Receiver Pin 2 |
+| D6 | Relay Indicator LED + |
+| D7 | Relay S |
