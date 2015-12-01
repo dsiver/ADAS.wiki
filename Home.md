@@ -12,5 +12,11 @@ Here is a picture of the finished prototype:
 
 ![ADAS prototype mounted to plywood](https://raw.githubusercontent.com/wiki/dsiver/ADAS/pictures/ADAS-mounted.png)  
 
+Take a look at the project in action:
+
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=so2m3rYfi-k
+" target="_blank"><img src="http://img.youtube.com/vi/so2m3rYfi-k/0.jpg" 
+alt="ADAS in action" width="240" height="180" border="10" /></a>
+
 ### Contributors
 David Siver
