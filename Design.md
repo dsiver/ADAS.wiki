@@ -52,4 +52,4 @@ For installing ADAS in a home, verify the voltage output of the bell transformer
 ![Assemble the UT box, outlet box, with rigid nipple between. Chase nipple goes opposite the UT box](pictures/rx-box1.JPG)
 ![Side of outlet box opposite UT box with chase nipple](pictures/rx-box2.JPG)
 9. Attach the 2nd receptacle to the ground and neutral wires in the UT box. Run a length of wire from the line side (gold) of the receptacle, through the chase nipple, into the outlet box, and attach to the Normally Open (NO) terminal of the relay. Attach the line terminal of the relay to the feed coming in from the power cable. Since the relay has exposed solder joints on its bottom and the outlet box is metal, you will need some way to insulate it from the box.
-![Connect the feed from the power cable to the line side of the relay, relay Normally Open terminal to line side of receptacle, insulate the bottom of relay board from metal outlet box](rx-box3.JPG)
+![Connect the feed from the power cable to the line side of the relay, relay Normally Open terminal to line side of receptacle, insulate the bottom of relay board from metal outlet box](pictures/rx-box3.JPG)
