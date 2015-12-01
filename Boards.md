@@ -19,7 +19,10 @@ Looking at the front of the transmitter board, the side with the round metal pla
 #### Connections  
 | Transmitter Pin | Arduino Pin |
 | --------------- | ----------- |
+| 1 | GND |
 | 2 | D5 |
+| 3 | 5V |
+| 4 | Antenna |
 
 
 
