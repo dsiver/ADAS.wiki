@@ -69,10 +69,6 @@ Connect the lamp to the terminals of the doorbell solenoid with the leads you so
 
 [RF Link receiver datasheet](http://cdn.sparkfun.com/datasheets/Wireless/General/RWS-371-6_433.92MHz_ASK_RF_Receiver_Module_Data_Sheet.pdf)  
 
-![Receiver](pictures/rx-board.JPG)  
-
-Since I chose to use F/F jumper wires from the relay, I can connect it to the breadboard with F/F jumpers.  
-
 Looking at the front of the receiver board, the side with the trim potentiometer and copper coil, the pinout from left to right is as following:  
 
 | Receiver Pin | Description |
@@ -94,6 +90,12 @@ Looking at the front of the receiver board, the side with the trim potentiometer
 | S | Signal In |
 | + | 5V |
 | - | GND |
+
+![Receiver](pictures/rx-board.JPG)  
+
+Since I chose to use F/F jumper wires from the relay, I can connect it to the breadboard with F/F jumpers.  
+
+##### Arduino Connections  
 
 | Arduino Pin | Device Pin |
 | --- | --- |
