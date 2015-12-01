@@ -48,4 +48,5 @@ For installing ADAS in a home, verify the voltage output of the bell transformer
 ![Attach cover to receptacle, plug power cable into live outlet, test receptacle](pictures/bell-transformer5.JPG)
 7. Check the transformer by touching the terminals with test leads.
 ![Check the transformer by touching the terminals with test leads](pictures/bell-transformer6.JPG)
-8. Assemble the UT box, 2nd outlet box, 
+8. Assemble the UT box and 2nd outlet box and power cable with the rigid nipple between them. Be sure to use lock nuts on both the inside and outside of each box. Use the chase nipple on the opposite side of the UT box with the threads on the inside of the box.
+![Assemble the UT box, outlet box, with rigid nipple between. Chase nipple goes opposite the UT box](pictures/rx-box1.jpg)
