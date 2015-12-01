@@ -10,7 +10,7 @@ The Arduino Doorbell Alert System (ADAS) utilizes radio frequencies and requires
 
 Here is a picture of the finished prototype:
 
-![ADAS Mounted](/pictures/ADAS-mounted.jpeg)
+![ADAS Mounted](/pictures/ADAS-mounted.JPG)
 
 ### Contributors
 David Siver
