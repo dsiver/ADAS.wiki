@@ -19,16 +19,12 @@ Looking at the front of the transmitter board, the side with the round metal pla
 For the antenna length, I used this online [antenna length calculator](http://www.csgnetwork.com/antennagenericfreqlencalc.html). I trimmed a piece of solid copper wire to ~6.5 inches and stuck it directly into the breadboard.  
 
 #### Connections  
-| Transmitter Pin | Arduino Pin |
-| --------------- | ----------- |
+| Transmitter Pin | Description | Arduino Pin |
+| --- | --- | --- |
 | 1 | GND |
-| 2 | D5 |
+| 2 | Data Out | D5 |
 | 3 | 5V |
 | 4 | Antenna |
-
-| Transmitter Indicator LED | Arduino Pin |
-| --- | --- |
-| + | D4 |
 
 ![Transmitter](pictures/tx-board.JPG)
 
