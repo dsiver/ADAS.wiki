@@ -43,6 +43,9 @@ For the antenna length, I used this online [antenna length calculator](http://ww
 
 Because the transformer outputs ~24VAC and ~12VAC is coming off the terminals of the bell solenoid, we must convert this output to something safe and usable for an Arduino. One approach would be to convert the AC voltage to DC and land it on a pin. However, that would have required trips to stores selling electronics components during the Thanksgiving holiday week, not something I was willing to do. Another approach would be purchasing an opto isolator, also requiring a trip to a store or waiting for a delivery. Since I had a spare doorbell button, which includes a lamp capable of running off 24VAC, a photo cell, and a 10K resistor, I opted (pun intended) to make my own isolator.  
 
+In this video, you can see what happens when I connect the lamp to the bell solenoid terminals and press the button to ring the doorbell:
+Se1R7xp_M-Q
+
 I used the following breadboard to assemble this circuit:
 ![Mini breadboard](pictures/parts-small-breadboard.JPG)  
 
