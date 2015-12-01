@@ -1,0 +1,23 @@
+# Arduino Doorbell Alert System (ADAS)
+
+## Design
+
+### Parts List
+
+* Arduino UNO x 2
+* Breadboard x 3 (one needs to be [mini](https://www.sparkfun.com/products/12043))
+* [Photo cell](https://www.sparkfun.com/products/90880
+* [5V Relay](https://www.parallax.com/product/27115)
+* [RF Link 433MHz Transmitter](https://www.sparkfun.com/products/10534)
+* [RF Link 433MHz Receiver](https://www.sparkfun.com/products/10532)
+* LED x 3 (one red, two yellow)
+* 220 Ohm resistors x 3
+* 470 Ohm resistors x 3
+* 10K Ohm resistor
+* [Outlet Boxes x 2](http://www-public.tnb.com/ps/fulltilt/index.cgi?part=4SDW12)
+
+
+For the purposes of this prototype, I used the following doorbell kit:
+[Utilitech White Doorbell Kit](http://www.lowes.com/pd_72914-85538-UT-27103-02_1z0vidf__?productId=50237321&pl=1&Ntt=doorbell)
+
+For installing ADAS in a home, verify the voltage output of the bell transformer and purchase a compatible doorbell button.
