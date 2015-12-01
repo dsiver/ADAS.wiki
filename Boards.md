@@ -57,6 +57,7 @@ Across from the photo resistor, I connected the lamp out of the spare doorbell b
 | - | A0 |
 
 ![Opto isolator attached to doorbell solenoid](pictures/tx-opto5.JPG)  
+Connect the lamp to the terminals of the doorbell solenoid with the leads you soldered to the lamp's board, polarity does not matter.  
 
 ---
 
