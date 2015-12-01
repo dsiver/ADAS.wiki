@@ -8,6 +8,8 @@ I placed 470 Ohm resistors between component and Arduino digital pin connections
 ---
 
 ### Transmitter  
+![RF Link 433MHz Transmitter](https://camo.githubusercontent.com/d7f3219e114cea208c6582f29cd91771db20ab2e/68747470733a2f2f646c6e6d6839697036763275632e636c6f756466726f6e742e6e65742f696d616765732f70726f64756374732f312f302f352f332f342f31303533342d3031615f6d656469756d2e6a7067)  
+
 [RF Link transmitter datasheet](http://cdn.sparkfun.com/datasheets/Wireless/General/TWS-BS-3_433.92MHz_ASK_RF_Transmitter_Module_Data_Sheet.pdf)  
 
 Looking at the front of the transmitter board, the side with the round metal plate, the pinout from left to right is:  
