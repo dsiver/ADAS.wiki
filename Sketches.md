@@ -1,5 +1,8 @@
 # Sketches
 
+In order for these sketches to compile, you will need to use the following library:  
+[VirtualWire](https://github.com/sparkfun/RF_Links/tree/master/Firmware/Arduino/libraries/VirtualWire)
+
 ## Transmitter  
 
 ```c++
@@ -171,19 +174,6 @@ void toggleRelay(String mode) {
   else if (mode == OFF) {
     digitalWrite(RELAY_PIN, RELAY_NO_OPEN);
     relayStatus = OFF;
-  }
-}
-
-void test() {
-  for (int i = 0; i < 3; i++) {
-    toggleLED(ON, RX_LED_PIN);
-    toggleLED(OFF, RELAY_LED_PIN);
-    toggleRelay(OFF);
-    delay(500);
-    toggleLED(OFF, RX_LED_PIN);
-    toggleLED(ON, RELAY_LED_PIN);
-    toggleRelay(ON);
-    delay(500);
   }
 }
 ```
