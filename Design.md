@@ -32,4 +32,4 @@ For installing ADAS in a home, verify the voltage output of the bell transformer
 #### Transformer
 
 1. Affix the transformer to one of the outlet boxes using a 1/2" knock out and the provided lock ring.  
-[[/pictures/bell-transformer1.jpg]]
+![Attach the transformer to the outlet box](bell-transformer1.JPG)
