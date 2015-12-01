@@ -1,6 +1,6 @@
 # Arduino Doorbell Alert System (ADAS)
 
-## Design
+## Assembly
 
 ### Parts List
 
