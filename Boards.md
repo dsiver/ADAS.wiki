@@ -23,6 +23,9 @@ Looking at the front of the transmitter board, the side with the round metal pla
 I used the following breadboard to assemble this circuit:
 ![Mini breadboard](pictures/parts-small-breadboard.JPG)  
 
+To interface the photo resistor, consider this informative tutorial from Adafruit:
+![Adafruit photo resistor guide](https://learn.adafruit.com/photocells/using-a-photocell)
+
 ![Opto isolator on mini breadboard, front](pictures/tx-opto1.JPG)  
 
 ![Opto isolator on mini breadboard, back](pictures/tx-opto2.JPG)  
