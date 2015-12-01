@@ -24,7 +24,9 @@ Looking at the front of the transmitter board, the side with the round metal pla
 | 3 | 5V |
 | 4 | Antenna |
 
-
+| Transmitter Indicator LED | Arduino Pin |
+| --- | --- |
+| + | D4 |
 
 ![Transmitter](pictures/tx-board.JPG)
 
@@ -49,6 +51,10 @@ Across from the photo resistor, I connected the lamp out of the spare doorbell b
 ![Opto isolator on mini breadboard, back](pictures/tx-opto2.JPG)  
 
 ![Opto isolator attached to breadboard](pictures/tx-opto4.JPG)  
+
+| Photocell | Transmitter Board |
+| --- | --- |
+| - | A0 |
 
 ![Opto isolator attached to doorbell solenoid](pictures/tx-opto5.JPG)  
 
