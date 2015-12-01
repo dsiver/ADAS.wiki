@@ -14,6 +14,7 @@
 * 220 Ohm resistors x 3
 * 470 Ohm resistors x 3
 * 10K Ohm resistor
+* Receptacle x 2
 * [Outlet Boxes x 2](http://www-public.tnb.com/ps/fulltilt/index.cgi?part=4SDW12)
 * [RS 12 Outlet Box Cover](http://www-public.tnb.com/ps/fulltilt/index.cgi?part=RS12)
 * [Blank cover](http://www.lowes.com/pd_55761-427-8752_1z0yt4x__?productId=3129183&pl=1&Ntt=box+cover)
@@ -35,3 +36,9 @@ For installing ADAS in a home, verify the voltage output of the bell transformer
 ![Attach the transformer to the outlet box](pictures/bell-transformer1.JPG)
 2. Strip back a generous amount of insulation from a CPU power cable and attach it to the box.
 ![Attach a power cable to the outlet box](pictures/bell-transformer2.JPG)
+3. Tap the ground (green), neutral (white), and line (black) wires with wire nuts, including pigtails from one of the receptacles.
+![Tap circuit with wire nuts, including receptacle](pictures/bell-transformer4.JPG)
+4. Attach the RS 12 cover to the receptacle and close the box.
+5. Plug the CPU cable into a live outlet.
+6. Check the receptacle with a meter or receptacle tester to make sure you wired it correctly.
+![Attach cover to receptacle, plug power cable into live outlet, test receptacle](pictures/bell-transformer5.JPG)
