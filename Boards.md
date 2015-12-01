@@ -6,7 +6,14 @@ Both boards are assembled with [Arduino UNO R3's](https://www.arduino.cc/en/Main
 ---
 
 ### Transmitter  
-[RF Link transmitter datasheet](http://cdn.sparkfun.com/datasheets/Wireless/General/TWS-BS-3_433.92MHz_ASK_RF_Transmitter_Module_Data_Sheet.pdf)
+[RF Link transmitter datasheet](http://cdn.sparkfun.com/datasheets/Wireless/General/TWS-BS-3_433.92MHz_ASK_RF_Transmitter_Module_Data_Sheet.pdf)  
+
+Looking at the front of the transmitter board, the side with the round metal plate, the pinout from left to right is:  
+1. GND  
+2. Data In  
+3. Vcc  
+4. Antenna  
+
 ![Transmitter](pictures/tx-board.JPG)
 
 ---
