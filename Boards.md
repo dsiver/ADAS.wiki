@@ -86,6 +86,8 @@ Looking at the front of the receiver board, the side with the trim potentiometer
 | 7 | GND |
 | 8 | Antenna |
 
+![5V Relay](https://www.parallax.com/sites/default/files/styles/full-size-product/public/27115.png?itok=boF3QYDg)  
+
 | Relay Pin | Description |
 | --- | --- |
 | S | Signal In |
