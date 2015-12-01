@@ -26,3 +26,10 @@ For the purposes of this prototype, I used the following doorbell kit:
 [Utilitech White Doorbell Kit](http://www.lowes.com/pd_72914-85538-UT-27103-02_1z0vidf__?productId=50237321&pl=1&Ntt=doorbell)
 
 For installing ADAS in a home, verify the voltage output of the bell transformer and purchase a compatible doorbell button.
+
+### Assembly
+
+#### Transformer
+
+1. Affix the transformer to one of the outlet boxes using a 1/2" knock out and the provided lock ring.  
+![Attach transformer to outlet box](/pictures/bell-transformer1.jpg)
