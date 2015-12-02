@@ -47,7 +47,7 @@ In the video below, you can see what happens when I connect the lamp to the bell
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=Se1R7xp_M-Q
 " target="_blank"><img src="http://img.youtube.com/vi/Se1R7xp_M-Q/0.jpg" 
-alt="ADAS in action" width="640" height="480" border="10" /></a>  
+alt="ADAS in action" width="700" height="525" border="10" /></a>  
 
 I used the following breadboard to assemble this circuit:  
 
