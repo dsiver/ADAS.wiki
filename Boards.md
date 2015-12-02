@@ -50,6 +50,7 @@ In the video below, you can see what happens when I connect the lamp to the bell
 alt="ADAS in action" width="640" height="480" border="10" /></a>  
 
 I used the following breadboard to assemble this circuit:  
+
 ![Mini breadboard](pictures/parts-small-breadboard.JPG)  
 
 To interface the photo resistor, consider this informative tutorial from Adafruit:  
