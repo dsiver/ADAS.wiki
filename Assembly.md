@@ -37,23 +37,33 @@ For installing ADAS in a home, verify the voltage output of the bell transformer
 #### Transformer
 
 1. Affix the transformer to one of the outlet boxes using a 1/2" knock out and the provided lock ring.  
-![Attach the transformer to the outlet box](pictures/bell-transformer1.JPG)
-2. Strip back a generous amount of insulation from a CPU power cable and attach it to the box.
-![Attach a power cable to the outlet box](pictures/bell-transformer2.JPG)
-3. Tap the ground (green), neutral (white), and line (black) wires with wire nuts, including pigtails from one of the receptacles.
-![Tap circuit with wire nuts, including receptacle](pictures/bell-transformer4.JPG)
-4. Attach the RS 12 cover to the receptacle and close the box.
-5. Plug the CPU cable into a live outlet.
-6. Check the receptacle with a meter or receptacle tester to make sure you wired it correctly.
-![Attach cover to receptacle, plug power cable into live outlet, test receptacle](pictures/bell-transformer5.JPG)
-7. Check the transformer by touching the terminals with test leads.
-![Check the transformer by touching the terminals with test leads](pictures/bell-transformer6.JPG)
-8. Assemble the UT box and 2nd outlet box and power cable with the rigid nipple between them. Be sure to use lock nuts on both the inside and outside of each box. Use the chase nipple for the outlet box on the opposite side of the UT box with the threads on the inside.
-![Assemble the UT box, outlet box, with rigid nipple between. Chase nipple goes opposite the UT box](pictures/rx-box1.JPG)
-![Side of outlet box opposite UT box with chase nipple](pictures/rx-box2.JPG)
-9. Attach the 2nd receptacle to the ground and neutral wires in the UT box. Run a length of wire from the line side (gold) of the receptacle, through the chase nipple, into the outlet box, and attach to the Normally Open (NO) terminal of the relay. Attach the line terminal of the relay to the feed coming in from the power cable. Since the relay has exposed solder joints on its bottom and the outlet box is metal, you will need some way to insulate it from the box.
-![Connect the feed from the power cable to the line side of the relay, relay Normally Open terminal to line side of receptacle, insulate the bottom of relay board from metal outlet box](pictures/rx-box3.JPG)
-10. Close up the UT box. Notice I have one tap between the relay and outlet. This is for a 5x20 5A 125V fuse. [Radio Shack](https://www.radioshack.com/products/radioshack-5-amp-in-line-fuse-holder-for-5x20mm-fuses?variant=5717205765) is supposed to carry an inline fuse holder, but I could not find one in stock locally. Attach wires of your choosing to the S (Signal), + (5V), - (GND) pins of the relay and run them through the chase nipple and outside the box. This is necessary to interface Arduino pins. I used F/F jumper wires.
-![Close UT Box, attach wires to relay and run through chase nipple to outside of box](pictures/rx-box4.JPG)
+![Attach the transformer to the outlet box](pictures/bell-transformer1.JPG)  
+
+2. Strip back a generous amount of insulation from a CPU power cable and attach it to the box.  
+![Attach a power cable to the outlet box](pictures/bell-transformer2.JPG)  
+
+3. Tap the ground (green), neutral (white), and line (black) wires with wire nuts, including pigtails from one of the receptacles.  
+![Tap circuit with wire nuts, including receptacle](pictures/bell-transformer4.JPG)  
+
+4. Attach the RS 12 cover to the receptacle and close the box.  
+
+5. Plug the CPU cable into a live outlet.  
+
+6. Check the receptacle with a meter or receptacle tester to make sure you wired it correctly.  
+![Attach cover to receptacle, plug power cable into live outlet, test receptacle](pictures/bell-transformer5.JPG)  
+
+7. Check the transformer by touching the terminals with test leads.  
+![Check the transformer by touching the terminals with test leads](pictures/bell-transformer6.JPG)  
+
+8. Assemble the UT box and 2nd outlet box and power cable with the rigid nipple between them. Be sure to use lock nuts on both the inside and outside of each box. Use the chase nipple for the outlet box on the opposite side of the UT box with the threads on the inside.  
+![Assemble the UT box, outlet box, with rigid nipple between. Chase nipple goes opposite the UT box](pictures/rx-box1.JPG)  
+
+![Side of outlet box opposite UT box with chase nipple](pictures/rx-box2.JPG)  
+
+9. Attach the 2nd receptacle to the ground and neutral wires in the UT box. Run a length of wire from the line side (gold) of the receptacle, through the chase nipple, into the outlet box, and attach to the Normally Open (NO) terminal of the relay. Attach the line terminal of the relay to the feed coming in from the power cable. Since the relay has exposed solder joints on its bottom and the outlet box is metal, you will need some way to insulate it from the box.  
+![Connect the feed from the power cable to the line side of the relay, relay Normally Open terminal to line side of receptacle, insulate the bottom of relay board from metal outlet box](pictures/rx-box3.JPG)  
+
+10. Close up the UT box. Notice I have one tap between the relay and outlet. This is for a 5x20 5A 125V fuse. [Radio Shack](https://www.radioshack.com/products/radioshack-5-amp-in-line-fuse-holder-for-5x20mm-fuses?variant=5717205765) is supposed to carry an inline fuse holder, but I could not find one in stock locally. Attach wires of your choosing to the S (Signal), + (5V), - (GND) pins of the relay and run them through the chase nipple and outside the box. This is necessary to interface Arduino pins. I used F/F jumper wires.  
+![Close UT Box, attach wires to relay and run through chase nipple to outside of box](pictures/rx-box4.JPG)  
 
 [On to setting up the boards](https://github.com/dsiver/ADAS/wiki/Boards)
