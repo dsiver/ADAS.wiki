@@ -38,11 +38,9 @@ For installing ADAS in a home, verify the voltage output of the bell transformer
 #### Transformer
 
 1. Affix the transformer to one of the outlet boxes using a 1/2" knock out and the provided lock ring.  
-
 ![Attach the transformer to the outlet box](pictures/bell-transformer1.JPG)  
 
 2. Strip back a generous amount of insulation from a CPU power cable and attach it to the box.  
-
 ![Attach a power cable to the outlet box](pictures/bell-transformer2.JPG)  
 
 3. Tap the ground (green), neutral (white), and line (black) wires with wire nuts, including pigtails from one of the receptacles.  
